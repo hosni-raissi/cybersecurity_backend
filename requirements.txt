@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-nmap
+requests
+beautifulsoup4
+pydantic
+google-generativeai
+sqlalchemy
+psycopg2
+python-dotenv
